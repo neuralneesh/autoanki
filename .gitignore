@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Virtual environments
+venv/
+.env
+.env.*
+
+# Anki data / exports
+*.apkg
+*.anki2
+*.anki21*
+*.csv
+*.txt
+
+# Ignore large temporary files
+.DS_Store

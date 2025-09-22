@@ -1,0 +1,18 @@
+# Core
+pandas>=2.0.0
+numpy>=1.24.0
+
+# OpenAI client
+openai>=1.0.0
+
+# Progress bar
+tqdm>=4.65.0
+
+# Environment variable management
+python-dotenv>=1.0.0
+
+# For working with Anki exports
+sqlite3-binary>=0.0.1  # needed if you query .anki2/.anki21b databases
+
+# Optional utilities
+requests>=2.31.0

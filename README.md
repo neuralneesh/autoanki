@@ -22,7 +22,7 @@ This project links **Anki cards** to **learning objectives (LOs)** using OpenAI 
 - Python 3.9+  
 - Dependencies:
   ```bash
-  pip install openai pandas numpy tqdm zstandard
+  pip install -r requirements.txt
   ```
 - An OpenAI API key:
   ```bash

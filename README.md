@@ -57,7 +57,7 @@ You should now have:
 
 ### 2. Embed your Anki cards
 ```bash
-python3 embed_anki_deck.py anki.txt anki_embeddings.csv
+python3 embed_anki_deck.py anki.txt
 ```
 
 This creates `anki_embeddings.csv` containing each card’s GUID, text, and embeddings.
@@ -76,16 +76,16 @@ Format should be:
 
 Then run:
 ```bash
-python3 make_learning_objectives.py heme_learning_objectives.csv
+python3 make_learning_objectives.py [name of pdf].pdf
 ```
 
-This creates `heme_learning_objectives.csv` with embeddings for each LO.
+This creates `[name of pdf]_learning_objectives.csv` with embeddings for each LO.
 
 ---
 
 ### 4. Match cards to objectives
 ```bash
-python3 select_cards.py anki_embeddings.csv heme_learning_objectives.csv
+python3 select_cards.py anki_embeddings.csv [name of pdf]_learning_objectives.csv
 ```
 
 This produces `learning_cards.csv` with:

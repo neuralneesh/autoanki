@@ -24,7 +24,7 @@ This project links **Anki cards** to **learning objectives (LOs)** using OpenAI 
   ```bash
   pip install -r requirements.txt
   ```
-- An OpenAI API key:
+- An OpenAI API key (https://platform.openai.com/api-keys):
   ```bash
   export OPENAI_API_KEY="sk-xxxxxxxxxxxxxxxx"
   ```
